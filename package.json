@@ -1,0 +1,16 @@
+{
+  "name": "employee_attendance_face_check_react_native_typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Employee Attendance Face Check starter using the FaceOnLive SDK",
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios"
+  },
+  "dependencies": {
+    "face-recognition-sdk": "file:../face-recognition-sdk",
+    "react": "18.3.1",
+    "react-native": "0.75.4"
+  }
+}
